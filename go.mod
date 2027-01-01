@@ -1,10 +1,10 @@
 module github.com/178inaba/go-freee
 
-go 1.25.0
+go 1.26.0
 
 require (
 	github.com/urfave/cli v1.22.17
-	golang.org/x/oauth2 v0.34.0
+	golang.org/x/oauth2 v0.38.0
 	golang.org/x/xerrors v0.0.0-20191011141410-1b5146add898
 )
 
